@@ -4,6 +4,9 @@
 [![Packagist](https://img.shields.io/badge/Torchvision-0.2.0-red.svg)]()
 [![Packagist](https://img.shields.io/badge/Python-3.5.2-blue.svg)]()
 
+![](https://cdn-images-1.medium.com/max/2000/1*HUmj7An3CvGrJiTZAgiHBw.png)
+
+
 Abstraction
 ---
 This project is trying to re-produce the concept of the Nvidia's paper - Image Inpainting for Irregular Holes Using
