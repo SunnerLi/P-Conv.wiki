@@ -14,4 +14,6 @@ Partial Convolutions. **You should notice that it's not the official implementat
 
 Introduction
 ---
-In this repo, we try to use MS-COCO to train the model from scratch since we don't have extra secondary storage to store whole ImageNet training data.       
+**You should notice the difference of the dataset!!** In this repo, we try to use **Places365-Standard (not ImageNet)** to train the model from scratch since we don't have extra secondary storage to store whole ImageNet training data. The Place365-Standard dataset contains 1.8 millions images. Second, we use **MS-COCO 2014 training dataset** to fine tune the parameters. At last, we use **CelebA-HQ** and **MS-COCO 2014 testing dataset** to evaluate our performance.
+
+       
