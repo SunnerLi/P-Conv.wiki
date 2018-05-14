@@ -17,5 +17,10 @@ Introduction
 
 Another points you should notice is that it's hard to re-produce the perfect result by using the hyper-parameters which paper had mentioned. Thus, we adopt two-stage training idea. In the first stage, the weight of style loss is set to 1 for 100 epoch. Next, the weight of style loss will be recovered as 120 for another 100 epoch which can avoid Fish Scale Artifacts.     
 
-
+TODO
+---
+- [ ] Write the `pconv_eval.py` to evaluate the PSNR of the whole testing folder (For the specific model)
+- [ ] Write the traditional U-Net (loss function is the same)
+- [ ] Write the U-Net training code
+- [ ] Write the `unet_eval.py` (Just as the same as `pconv_eval.py`)    
        
