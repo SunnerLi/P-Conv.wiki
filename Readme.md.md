@@ -9,8 +9,7 @@
 
 Abstraction
 ---
-This project is trying to re-produce the concept of the Nvidia's paper - Image Inpainting for Irregular Holes Using
-Partial Convolutions. **You should notice that it's not the official implementation. Besides, this project doesn't re-produce the full result in the paper!** The next section will introduce the detail of this project.    
+This project is trying to re-produce the concept of the Nvidia's paper - [Image Inpainting for Irregular Holes Using Partial Convolutions](https://arxiv.org/pdf/1804.07723.pdf). **You should notice that it's not the official implementation. Besides, this project doesn't re-produce the full result in the paper!** The next section will introduce the detail of this project.    
 
 Introduction
 ---
