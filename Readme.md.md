@@ -15,7 +15,9 @@ Introduction
 ---
 **You should notice the difference of the dataset!!** In this repo, we try to use **Places365-Standard (not ImageNet)** to train the model from scratch since we don't have extra secondary storage to store whole ImageNet training data, and we do the pre-training for 20 epochs. The Place365-Standard dataset contains 1.8 millions images. Second, we use **MS-COCO 2014 training dataset** to fine tune the model. At last, we use **MS-COCO 2014 testing dataset** to evaluate our performance.    
 
-Another points you should notice is that it's hard to re-produce the perfect result by using the hyper-parameters which paper had mentioned. Thus, we adopt two-stage training idea. In the first stage, the weight of style loss is set to 1 for 100 epoch. Next, the weight of style loss will be recovered as 120 for another 100 epoch which can avoid Fish Scale Artifacts.     
+Another dataset we measure on is the **Pascal VOC 2007**. According to the concept of partial convolution, it's no influence to do the zero padding toward both image and mask. By this idea, we try to fine tune and measure the performance with size of 224 * 224.    
+
+For the last ,another points you should notice is that it's hard to re-produce the perfect result by using the hyper-parameters which paper had mentioned. Thus, we adopt two-stage training idea. In the first stage, the weight of style loss is set to 1 for 100 epoch. Next, the weight of style loss will be recovered as 120 for another 100 epoch which can avoid Fish Scale Artifacts.     
 
 TODO
 ---
