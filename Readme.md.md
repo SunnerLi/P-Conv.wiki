@@ -19,8 +19,18 @@ Another points you should notice is that it's hard to re-produce the perfect res
 
 TODO
 ---
-- [ ] Write the `pconv_eval.py` to evaluate the PSNR of the whole testing folder (For the specific model)
-- [ ] Write the traditional U-Net (loss function is the same)
-- [ ] Write the U-Net training code
-- [ ] Write the `unet_eval.py` (Just as the same as `pconv_eval.py`)    
+- [ ] Check if the place365 can be used to train the model
+
+Usage
+---
+Two stage training:
+```
+$ python3 train.py --model_type pconv --model_path pconv.pth --epoch 2000 --lr 0.001 --lambda_style 1
+$ python3 train.py --model_type pconv --model_path pconv.pth --epoch 1000 --lr 0.0001 --lambda_style 120
+```
+
+Train U-Net:
+```
+$ python3 train.py --model_type unet --model_path unet.pth --epoch 3000 --lr 0.0001 --lambda_style 120
+```
        
