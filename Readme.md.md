@@ -27,7 +27,7 @@ Usage
 ---
 Two stage training:
 ```
-$ python3 train.py --model_type pconv --model_path pconv.pth --epoch 2000 --lr 0.001 --lambda_style 1
+$ python3 train.py --epoch 20 --batch_size 4 --image_folder ../ext/Place365_dataset/result --model_path pconv.pth --model_type pconv --record_time 100 --record_path pconv_1to20.csv --freeze False --lr 0.001 --lambda_style 1 
 $ python3 train.py --model_type pconv --model_path pconv.pth --epoch 1000 --lr 0.0001 --lambda_style 120
 ```
 
