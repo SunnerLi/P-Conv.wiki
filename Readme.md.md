@@ -22,10 +22,19 @@ For the last ,another points you should notice is that it's hard to re-produce t
 
 Usage
 ---
-Two stage training:
+If you want to train from scratch, you can choose to train directly, or train with two-stage strategy. The following list the command you should type.    
 ```
-$ python3 train.py --epoch 20 --batch_size 4 --image_folder ../ext/Place365_dataset/result --model_path pconv.pth --model_type pconv --record_time 100 --record_path pconv_1to20.csv --freeze False --lr 0.001 --lambda_style 1 
-$ python3 train.py --model_type pconv --model_path pconv.pth --epoch 1000 --lr 0.0001 --lambda_style 120
+# Pre-train (1st stage)
+$ python3 train.py --epoch 10 --batch_size 4 --image_folder <Place365_dataset_folder> --model_path pconv.pth --model_type pconv --record_time 100 --record_path pconv_1to10.csv --freeze False --lr 0.02 --lambda_style 1 
+
+# Pre-train (2nd stage)
+$ python3 train.py --epoch 10 --batch_size 4 --image_folder <Place365_dataset_folder> --model_path pconv.pth --model_type pconv --record_time 100 --record_path pconv_11to20.csv --freeze False --lr 0.002 --lambda_style 120 
+
+# Remain the pre-trained result before you fine-tune
+$ cp pconv.pth pconv_tune.pth
+
+# Fine-tune
+$ python3 train.py --epoch 400 --batch_size 4 --image_folder <MSCOCO_dataset_folder> --model_path pconv_tune.pth --model_type pconv --record_time 100 --record_path pconv_tune.csv --freeze True --lr 0.0002 --lambda_style 120 
 ```
 
 Train U-Net:
@@ -35,6 +44,6 @@ $ python3 train.py --model_type unet --model_path unet.pth --epoch 3000 --lr 0.0
 
 Result
 ---
-The training loss curve is shown below. We record the loss for each 1000 iteration, and list the front 20 epoch.    
+The training loss curve is shown below. We record the loss for each 100 iteration, and list the front 20 epoch.    
 ![](https://raw.githubusercontent.com/SunnerLi/partial/master/appendix/merge.png?token=AK99R3xvYG86Nr19bZvw6tUD2rHB0AjZks5bPJJmwA%3D%3D)
        
