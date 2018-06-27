@@ -89,6 +89,7 @@ python3 test.py --image_path data/test/kker_blur.jpg --model_path pconv3_fine_tu
 
 Result
 ---
-The training loss curve is shown below. We record the loss for each 100 iteration, and list the front 20 epoch.    
 ![](https://raw.githubusercontent.com/SunnerLi/partial/master/appendix/merge.png?token=AK99R3xvYG86Nr19bZvw6tUD2rHB0AjZks5bPJJmwA%3D%3D)
+The training loss curve is shown above. We record the loss for each 100 iteration, and list the front 20 epoch. As you can see, the convergence for the last 10 epoch is still instable. However, the trend of size 256 is very similar to the size 224. It shows that the partial convolution U-Net can indeed adapt for arbitrary size (not the exponential of 2).         
+
        
