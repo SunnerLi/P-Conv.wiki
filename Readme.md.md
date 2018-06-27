@@ -55,6 +55,29 @@ $ cp unet.pth unet_tune.pth
 $ python3 train.py --epoch 400 --batch_size 4 --image_folder <MSCOCO_dataset_folder> --model_path unet_tune.pth --model_type unet --record_time 100 --record_path unet_tune.csv --freeze True --lr 0.0002 --lambda_style 120 
 ```
 
+### Testing
+We also provide our training result to let you perform the inpainting ability right away! Just download from the following link.    
+
+1. The partial-convolution U-Net pre-trained result after 20 epoch on Place365 only, and the size of image is 256 x 256
+```
+https://drive.google.com/file/d/1_r0Ek2CaPGfiIcchpxdzBbUrELjZwRNN/view?usp=sharing
+```
+
+2. The partial-convolution U-Net result after fine tune on MS-COCO 2014, and the size of image is 256 x 256
+```
+https://drive.google.com/file/d/1noLXmAkCiSn7-LLPS8lpy4jVc_Br0paa/view?usp=sharing
+```
+
+3. The traditional U-Net pre-trained result after 20 epoch on Place365 only, and the size of image is 256 x 256
+```
+https://drive.google.com/file/d/1YLGXLndVgM0CkRd_s8-lgaGV_QUwG7rx/view?usp=sharing
+```
+
+4. The partial-convolution U-Net pre-trained result after 20 epoch on Place365 only, and the size of image is 224 x 224
+```
+https://drive.google.com/file/d/1VUxNQQXIRP6n92cT-z2F6rtDIOwxEyoo/view?usp=sharing
+```
+
 Result
 ---
 The training loss curve is shown below. We record the loss for each 100 iteration, and list the front 20 epoch.    
