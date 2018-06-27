@@ -32,4 +32,9 @@ Train U-Net:
 ```
 $ python3 train.py --model_type unet --model_path unet.pth --epoch 3000 --lr 0.0001 --lambda_style 120
 ```
+
+Result
+---
+The training loss curve is shown below. We record the loss for each 1000 iteration, and list the front 20 epoch.    
+![](https://raw.githubusercontent.com/SunnerLi/partial/master/appendix/merge.png?token=AK99R3xvYG86Nr19bZvw6tUD2rHB0AjZks5bPJJmwA%3D%3D)
        
