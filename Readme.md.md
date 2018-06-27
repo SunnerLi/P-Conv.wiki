@@ -1,4 +1,4 @@
-## PCONV
+## P-Conv
 ### The implementation of the partial convolution
 
 [![Packagist](https://img.shields.io/badge/Pytorch-0.4.0+-red.svg)]()
