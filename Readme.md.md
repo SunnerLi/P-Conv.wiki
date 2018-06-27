@@ -102,5 +102,14 @@ During training, the convergence of U-Net is much faster than partial U-Net. Som
 |---|---|---|
 | PSNR  | 22.65  | 13.37  |
 
+The above table shows the PSNR value toward the testing image. Even though the Partial U-Net can get higher score, the result is not satisfied. You can try the following command to evaluate the other dataset by yourself.    
+
+```
+# Evaluate the performance of partial U-Net
+$ python3 eval.py --model_type pconv --model_path pconv3_fine_tune_mscoco.pth --folder_path <image_folder> --mask_path  <mask_folder>
+
+# Evaluate the performance of traditional U-Net
+$ python3 eval.py --model_type unet --model_path unet_256.pth --folder_path <image_folder> --mask_path <mask_folder>
+```
 
        
