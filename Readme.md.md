@@ -96,6 +96,7 @@ kker picture.
 
 The figure illustrates the render result. This image is captured by my friend, and it's not from official dataset.  However, the perfect result which paper showed cannot be seen in this re-implementation. The face region in the image is just like rendering with colorful style. On the other hand, the U-Net tends to render with identity mapping.    
 
-During training, the convergence of U-Net is much faster than partial U-Net. Some level of convergence in partial U-Net can also be seen in training stage. We guess that the partial convolution can only learn the meaningful feature after enough bunch of training. The performance is limit if the training is not enough.      
+During training, the convergence of U-Net is much faster than partial U-Net. Some level of convergence in partial U-Net can also be seen in training stage. We guess that the partial convolution can only learn the meaningful feature after **enough tremendous of training**. The performance is limit if the training is not enough.    
+
 
        
