@@ -22,7 +22,9 @@ For the last ,another points you should notice is that it's hard to re-produce t
 
 Usage
 ---
+### Training
 If you want to train from scratch, you can choose to train directly, or train with two-stage strategy. The following list the command you should type.    
+<br/>
 Train partial-convolution U-Net: 
 ```
 # Pre-train (1st stage)
