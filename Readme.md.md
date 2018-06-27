@@ -10,7 +10,7 @@
 
 Abstraction
 ---
-This project is trying to re-produce the concept of the Nvidia's paper - [Image Inpainting for Irregular Holes Using Partial Convolutions](https://arxiv.org/abs/1804.07723). **You should notice that it's not the official implementation. Besides, this project doesn't re-produce the full result in the paper!** The next section will introduce the detail of this project.    
+This project is trying to re-produce the concept of the Nvidia's paper - [Image Inpainting for Irregular Holes Using Partial Convolutions](https://arxiv.org/abs/1804.07723)[1]. **You should notice that it's not the official implementation. Besides, this project doesn't re-produce the full result in the paper!** The next section will introduce the detail of this project.    
 
 Introduction
 ---
@@ -114,5 +114,5 @@ $ python3 eval.py --model_type unet --model_path unet_256.pth --folder_path <ima
 
 Reference
 ---
-
+[1] Guilin Liu, Fitsum A. Reda, Kevin J. Shih, Ting-Chun Wang, Andrew Tao, and Bryan Catanzaro, " Image Inpainting for Irregular Holes Using Partial Convolutions,"  arXiv: 1804.07723 [cs.CV], April 2018.
        
