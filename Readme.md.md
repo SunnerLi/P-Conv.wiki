@@ -98,5 +98,9 @@ The figure illustrates the render result. This image is captured by my friend, a
 
 During training, the convergence of U-Net is much faster than partial U-Net. Some level of convergence in partial U-Net can also be seen in training stage. We guess that the partial convolution can only learn the meaningful feature after **enough tremendous of training**. The performance is limit if the training is not enough.    
 
+|   | Partial U-Net  | U-Net  |   
+|---|---|---|
+| PSNR  | 22.65  | 13.37  |
+
 
        
