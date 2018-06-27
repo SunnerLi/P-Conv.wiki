@@ -114,5 +114,5 @@ $ python3 eval.py --model_type unet --model_path unet_256.pth --folder_path <ima
 
 Reference
 ---
-[1] Guilin Liu, Fitsum A. Reda, Kevin J. Shih, Ting-Chun Wang, Andrew Tao, and Bryan Catanzaro, " Image Inpainting for Irregular Holes Using Partial Convolutions,"  arXiv: 1804.07723 [cs.CV], April 2018.
+[1] Guilin Liu, Fitsum A. Reda, Kevin J. Shih, Ting-Chun Wang, Andrew Tao, and Bryan Catanzaro, "Image Inpainting for Irregular Holes Using Partial Convolutions,"  arXiv: 1804.07723 [cs.CV], April 2018.
        
