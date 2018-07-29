@@ -68,4 +68,16 @@ python3 test.py --image_path data/test/kker_blur.jpg --model_path pconv3_fine_tu
 
 Hardware & Time
 ---
-The hardware we use is the server with GTX 1080Ti. For each model, we use single GPU to do the training. The total number of GPU we use is 3. The total training time is about 3 weeks. Moreover, we train again this summer in order to obtain the better performance while the training time is 1 month.      
+The hardware we use is the server with GTX 1080Ti. For each model, we use single GPU to do the training. The total number of GPU we use is 3. The total training time is about 3 weeks. Moreover, we train again this summer in order to obtain the better performance while the training time is about 1 month.      
+
+Result
+---
+The following shows the render result which is sampled from original Place365. For simplicity, we only capture the image of air-plane. You can try to sample the other image by your own.    
+
+The figure illustrates the render result. This image is captured by my friend, and it's not from official dataset. After we train again, the face of the person can be render normally, even though the perfect erasing is still not obtained.     
+
+|   | Testing image  | Place365  |   
+|---|---|---|
+| PSNR  | 28.73  | 27.86  |
+
+We also provide the quantitative comparison. The above table shows the PSNR value toward different data distribution. The `Testing image` is the image with my friend, and the random 10 images is selected from Place365, and we name them as `Place365`. The mask is random selected which ratio of hole is between 0.01 to 0.2. The table shows that the model can really perform for the specific level of inpainting.    
