@@ -5,6 +5,8 @@
 [![Packagist](https://img.shields.io/badge/Torchvision-0.2.0-red.svg)]()
 [![Packagist](https://img.shields.io/badge/Python-3.5.2-blue.svg)]()
 
+![](https://github.com/SunnerLi/P-Conv/blob/master/data/readme_img/mix.png)
+
 Abstraction
 ---
 This project is trying to re-produce the concept of the Nvidia's paper - [Image Inpainting for Irregular Holes Using Partial Convolutions](https://arxiv.org/abs/1804.07723)[1]. **You should notice that it's not the official implementation. Besides, this project doesn't re-produce the full result in the paper!** The next section will introduce the detail of this project.    
@@ -72,10 +74,12 @@ The hardware we use is the server with GTX 1080Ti. For each model, we use single
 
 Result
 ---
-The following shows the render result which is sampled from original Place365. For simplicity, we only capture the image of air-plane. You can try to sample the other image by your own.    
 
-The figure illustrates the render result. This image is captured by my friend, and it's not from official dataset. After we train again, the face of the person can be render normally, even though the perfect erasing is still not obtained.     
+![](https://github.com/SunnerLi/P-Conv/blob/master/data/readme_img/mix2.png)
 
+The above image shows the render result which is sampled from original Place365. For simplicity, we only capture the image of air-plane. You can try to sample the other image by your own. In this figure, the lowest row is the image is captured by my friend, and it's not from official dataset. After we train again, the face of the person can be render normally, even though the perfect erasing is still not obtained.      
+
+   
 |  PSNR | Testing image  | Place365  |   
 |---|---|---|
 |  PConv | **28.73**  | **27.86**  |
