@@ -65,7 +65,7 @@ https://drive.google.com/file/d/1Ss27dJ5TsQ39rCrUtEDnHt7eWst2jJyn/view?usp=shari
 After you download the model, you can check the inpainting result by this command. We provide the inpainting mechanism by using partial-convolution U-Net. If you want to try with traditional U-Net, just do a little revision in `test.py` slightly.     
 
 ```
-python3 test.py --image_path data/test/kker_blur.jpg --model_path pconv3_fine_tune_coco.pth
+python3 test.py --image_path data/test/kker_blur.jpg --model_path pconv_256_retrain.pth
 ```
 
 Hardware & Time
