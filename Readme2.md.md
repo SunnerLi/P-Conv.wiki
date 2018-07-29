@@ -76,9 +76,10 @@ The following shows the render result which is sampled from original Place365. F
 
 The figure illustrates the render result. This image is captured by my friend, and it's not from official dataset. After we train again, the face of the person can be render normally, even though the perfect erasing is still not obtained.     
 
-|   | Testing image  | Place365  |   
+|  PSNR | Testing image  | Place365  |   
 |---|---|---|
-| PSNR  | 28.73  | 27.86  |
+|  PConv | **28.73**  | **27.86**  |
+|  U-Net | 13.37  | 18.62  |
 
 We also provide the quantitative comparison. The above table shows the PSNR value toward different data distribution. The `Testing image` is the image with my friend, and the random 10 images is selected from Place365, and we name them as `Place365`. The mask is random selected which ratio of hole is between 0.01 to 0.2. The table shows that the model can really perform for the specific level of inpainting.    
 
