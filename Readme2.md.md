@@ -54,3 +54,18 @@ $ python3 train.py --epoch 400 --batch_size 4 --image_folder <MSCOCO_dataset_fol
 
 ### Testing (New)
 After 08/2018, we only provide the pre-trained model with size 256 which is trained again by ourself. You can refer to the original [page](https://github.com/SunnerLi/P-Conv/wiki/Readme.md) to download the rest pre-trained model. However, you can also perform the inpainting ability with this model right away! Just download from the following link.    
+
+* The partial-convolution U-Net pre-trained result after 20 epoch on Place365 only, and the size of image is 256 x 256
+```
+https://drive.google.com/file/d/1Ss27dJ5TsQ39rCrUtEDnHt7eWst2jJyn/view?usp=sharing
+```
+
+After you download the model, you can check the inpainting result by this command. We provide the inpainting mechanism by using partial-convolution U-Net. If you want to try with traditional U-Net, just do a little revision in `test.py` slightly.     
+
+```
+python3 test.py --image_path data/test/kker_blur.jpg --model_path pconv3_fine_tune_coco.pth
+```
+
+Hardware & Time
+---
+The hardware we use is the server with GTX 1080Ti. For each model, we use single GPU to do the training. The total number of GPU we use is 3. The total training time is about 3 weeks. Moreover, we train again this summer in order to obtain the better performance while the training time is 1 month.      
