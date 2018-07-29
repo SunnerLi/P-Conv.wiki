@@ -81,3 +81,8 @@ The figure illustrates the render result. This image is captured by my friend, a
 | PSNR  | 28.73  | 27.86  |
 
 We also provide the quantitative comparison. The above table shows the PSNR value toward different data distribution. The `Testing image` is the image with my friend, and the random 10 images is selected from Place365, and we name them as `Place365`. The mask is random selected which ratio of hole is between 0.01 to 0.2. The table shows that the model can really perform for the specific level of inpainting.    
+
+Reference
+---
+[1] Guilin Liu, Fitsum A. Reda, Kevin J. Shih, Ting-Chun Wang, Andrew Tao, and Bryan Catanzaro, "Image Inpainting for Irregular Holes Using Partial Convolutions,"  arXiv: 1804.07723 [cs.CV], April 2018.
+       
